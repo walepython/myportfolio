@@ -50,7 +50,7 @@ const Navbar = () => {
           {/* Brand/Logo with a glowing effect */}
           <div className="text-2xl font-bold">
             <a href="#home" className="px-5 py-2 text-purple-300 text-xl font-semibold border-2 border-purple-400 rounded-full shadow-[0_0_15px_rgba(168,85,247,0.6)] hover:shadow-[0_0_25px_rgba(168,85,247,0.9)] transition-shadow duration-300 ease-in-out">
-             Happy Dev
+             Walepython Dev
             </a>
           </div>
 
