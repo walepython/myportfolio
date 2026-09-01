@@ -83,6 +83,17 @@ const PortfolioShowcase = () => {
       githubUrl: 'https://github.com/walepython/Inventrory-management-system',
       liveUrl: 'https://soft-torrone-c5a63b.netlify.app',
       tags: ['Java', 'Spring Boot', 'React', 'MySQL', 'JWT'],
+     
+    },
+
+    {
+      id: 7,
+      image: './images/EMS-image.PNG',
+      title: 'EMPLOYEE MANAGEMENT SYSTEM',
+      description: 'A full-stack employee management platform with role-based authentication, employee and department CRUD operations, and automated salary calculation based on years of experience.',
+      githubUrl: 'https://github.com/walepython/Employee-java-backend',
+      liveUrl: 'https://employee-java-frontend.vercel.app/',
+      tags: ['Java', 'Spring Boot', 'React', 'PostgreSQL'],
       badge: '🆕 Latest',
     },
   ];
@@ -209,8 +220,8 @@ const PortfolioShowcase = () => {
             {/* Download Button */}
             <div className="flex justify-center mb-8">
               <a
-                href="./Walepython CV(4).pdf"
-                download="./Walepython CV(4).pdf"
+                href="./Adewale_CV_4.pdf"
+                download="./Adewale_CV_4.pdf"
                 className="flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-500 hover:to-blue-500 rounded-full text-white font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg shadow-purple-500/25"
               >
                 <FaDownload className="text-xl" />
@@ -349,6 +360,22 @@ const PortfolioShowcase = () => {
                           'Integrated file upload system for product images with local storage service',
                         ],
                       },
+
+                      {
+                        title: 'Employee Management System',
+                        period: '2026',
+                        tech: 'Java · Spring Boot · React.js · PostgreSQL · Docker · Render',
+                        liveUrl: 'https://employee-java-frontend.vercel.app/',
+                        githubUrl: 'https://github.com/walepython/Employee-java-backend',
+                        points: [
+                          'Built a full-stack employee management system with Java Spring Boot REST API and React.js frontend',
+                          'Implemented BCrypt-hashed authentication with Spring Security for role-based access control (Admin/User)',
+                          'Designed PostgreSQL database with JPA/Hibernate ORM for employees, departments, and users',
+                          'Deployed backend on Render with Docker and Aiven-hosted cloud PostgreSQL database',
+                          'Automated salary and tax calculation based on years of experience',
+                        ],
+                      },
+
                       {
                         title: 'Food & Beverage E-Commerce Platform',
                         period: '2024',
