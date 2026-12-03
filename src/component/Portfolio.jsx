@@ -30,53 +30,31 @@ const PortfolioShowcase = () => {
   ];
 
   const projects = [
+
     {
       id: 1,
-      image: './images/Capture1.PNG',
-      title: 'FOOD & BEVERAGE',
-      description: 'A full-stack e-commerce platform for food products with dynamic pricing, shopping cart, and vendor management.',
-      githubUrl: 'https://github.com/walepython/Food-Beverage',
-      liveUrl: 'https://waminisce.pythonanywhere.com/page/index/',
-      tags: ['Python', 'Django', 'SQL'],
+      image: './images/Capture-agro1.PNG',
+      title: 'FEMAGRO – AGRICULTURE PLATFORM',
+      description: 'A deployed agriculture education and marketplace platform with farming resources, crop and livestock information, seller management, product enquiries, and cloud media storage.',
+      githubUrl: 'https://github.com/walepython/FemAgro_project',
+      liveUrl: 'https://femagro-project.onrender.com',
+      tags: ['Python', 'Django', 'PostgreSQL', 'JavaScript', 'Cloudinary'],
+      badge: 'Featured',
     },
+    
     {
       id: 2,
-      image: './images/Capture2.PNG',
-      title: 'ROCKY NAIJA',
-      description: 'A full-stack event management app that lets users explore and register for events with a smooth and interactive experience.',
-      githubUrl: 'https://github.com/walepython/First-Event-project',
-      liveUrl: 'https://web-production-dc5f.up.railway.app/',
-      tags: ['Python', 'Django', 'SQL'],
+      image: './images/EMS-image.PNG',
+      title: 'EMPLOYEE MANAGEMENT SYSTEM',
+      description: 'A full-stack employee management platform with role-based authentication, employee and department CRUD operations, and automated salary calculation based on years of experience.',
+      githubUrl: 'https://github.com/walepython/Employee-java-backend',
+      liveUrl: 'https://employee-java-frontend.vercel.app/',
+      tags: ['Java', 'Spring Boot', 'React', 'PostgreSQL'],
+      badge: '🆕 Latest',
     },
+    
     {
       id: 3,
-      image: './images/Capture3.PNG',
-      title: 'FRAME VENDOR',
-      description: 'A full-featured e-commerce website for frame paints with intuitive shopping experience and modern UI.',
-      githubUrl: 'https://github.com/walepython/FrameProjectApp',
-      liveUrl: 'https://frame-project-app.vercel.app/',
-      tags: ['React', 'Tailwind CSS', 'HTML'],
-    },
-    {
-      id: 4,
-      image: './images/Capture4.PNG',
-      title: 'POULTRY PLAN',
-      description: 'A recreation of the Poultry Plan app with clean UI and responsive layout.',
-      githubUrl: 'https://github.com/walepython/poultry-project',
-      liveUrl: 'https://poultry-project-bkd7.vercel.app',
-      tags: ['HTML', 'CSS', 'JavaScript'],
-    },
-    {
-      id: 5,
-      image: './images/Capture5.PNG',
-      title: 'SWEETLIFE',
-      description: 'A movie streaming app where users can watch local and foreign films with a clean, intuitive interface.',
-      githubUrl: 'https://github.com/walepython/my-movie-project',
-      liveUrl: 'https://my-movie-project-ljng.vercel.app',
-      tags: ['React', 'Tailwind CSS', 'HTML'],
-    },
-    {
-      id: 6,
       image: './images/Capture-inventory.PNG',
       title: 'INVENTORY MANAGEMENT SYSTEM',
       description: 'A full-stack inventory management system with JWT authentication, product tracking, supplier management, incoming/outgoing orders, and role-based staff access control.',
@@ -85,16 +63,51 @@ const PortfolioShowcase = () => {
       tags: ['Java', 'Spring Boot', 'React', 'MySQL', 'JWT'],
      
     },
-
+    {
+      id: 4,
+      image: './images/Capture3.PNG',
+      title: 'FRAME VENDOR',
+      description: 'A full-featured e-commerce website for frame paints with intuitive shopping experience and modern UI.',
+      githubUrl: 'https://github.com/walepython/FrameProjectApp',
+      liveUrl: 'https://frame-project-app.vercel.app/',
+      tags: ['React', 'Tailwind CSS', 'HTML'],
+    },
+    {
+      id: 5,
+      image: './images/Capture4.PNG',
+      title: 'POULTRY PLAN',
+      description: 'A recreation of the Poultry Plan app with clean UI and responsive layout.',
+      githubUrl: 'https://github.com/walepython/poultry-project',
+      liveUrl: 'https://poultry-project-bkd7.vercel.app',
+      tags: ['HTML', 'CSS', 'JavaScript'],
+    },
+    {
+      id: 6,
+      image: './images/Capture5.PNG',
+      title: 'SWEETLIFE',
+      description: 'A movie streaming app where users can watch local and foreign films with a clean, intuitive interface.',
+      githubUrl: 'https://github.com/walepython/my-movie-project',
+      liveUrl: 'https://my-movie-project-ljng.vercel.app',
+      tags: ['React', 'Tailwind CSS', 'HTML'],
+    },
     {
       id: 7,
-      image: './images/EMS-image.PNG',
-      title: 'EMPLOYEE MANAGEMENT SYSTEM',
-      description: 'A full-stack employee management platform with role-based authentication, employee and department CRUD operations, and automated salary calculation based on years of experience.',
-      githubUrl: 'https://github.com/walepython/Employee-java-backend',
-      liveUrl: 'https://employee-java-frontend.vercel.app/',
-      tags: ['Java', 'Spring Boot', 'React', 'PostgreSQL'],
-      badge: '🆕 Latest',
+      image: './images/Capture2.PNG',
+      title: 'ROCKY NAIJA',
+      description: 'A full-stack event management app that lets users explore and register for events with a smooth and interactive experience.',
+      githubUrl: 'https://github.com/walepython/First-Event-project',
+      liveUrl: 'https://web-production-dc5f.up.railway.app/',
+      tags: ['Python', 'Django', 'SQL'],
+    },
+
+    {
+      id: 8,
+      image: './images/Capture1.PNG',
+      title: 'FOOD & BEVERAGE',
+      description: 'A full-stack e-commerce platform for food products with dynamic pricing, shopping cart, and vendor management.',
+      githubUrl: 'https://github.com/walepython/Food-Beverage',
+      liveUrl: 'https://waminisce.pythonanywhere.com/page/index/',
+      tags: ['Python', 'Django', 'SQL'],
     },
   ];
 
@@ -220,8 +233,8 @@ const PortfolioShowcase = () => {
             {/* Download Button */}
             <div className="flex justify-center mb-8">
               <a
-                href="./Adewale_CV_4.pdf"
-                download="./Adewale_CV_4.pdf"
+                href="./Onidare_Adewale_CV.pdf"
+                download="./Onidare_Adewale_CV.pdf"
                 className="flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-500 hover:to-blue-500 rounded-full text-white font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg shadow-purple-500/25"
               >
                 <FaDownload className="text-xl" />
@@ -264,7 +277,10 @@ const PortfolioShowcase = () => {
                     Professional Summary
                   </h3>
                   <p className="text-gray-400 text-sm leading-relaxed pl-10">
-                    Detail-oriented Web Developer with 2+ years of experience designing and building responsive websites and dynamic web applications using React.js, Django, and modern frontend frameworks. Adept at API integration, performance optimization, and delivering user-friendly interfaces. Proven ability to reduce website load time by 40% and collaborate effectively in Agile teams.
+                  Junior full-stack developer completing an Advanced Diploma in Software Engineering, with seven deployed projects built on
+                  Java Spring Boot, React and Django. Builds REST APIs with JWT and role-based authentication, designs relational databases,
+                  and containerises apps with Docker for cloud deployment. Uses AI-assisted tools such as Claude Code and ChatGPT to build,
+                  debug and test faster. Seeking an entry-level developer role.
                   </p>
                 </div>
 
@@ -346,6 +362,20 @@ const PortfolioShowcase = () => {
                   </h3>
                   <div className="pl-10 space-y-4">
                     {[
+                      {
+                        title: 'FemAgro – Agriculture Education & Marketplace Platform',
+                        period: '2026',
+                        tech: 'Python · Django · PostgreSQL · JavaScript · Cloudinary · Render',
+                        liveUrl: 'https://femagro-project.onrender.com',
+                        githubUrl: 'https://github.com/walepython/FemAgro_project',
+                        points: [
+                          'Built and deployed an agriculture platform featuring farming guides, crop and livestock information, and agricultural technology content',
+                          'Developed a marketplace workflow with seller registration, admin approval, product listings, and customer enquiries',
+                          'Created seller and administrative dashboards for managing listings, approvals, and enquiries',
+                          'Configured Cloudinary for cloud-based media storage and PostgreSQL for production data',
+                          'Implemented a Paystack donation workflow with transaction verification and webhook handling in test mode',
+                        ],
+                      },
                       {
                         title: 'Inventory Management System',
                         period: '2025 – Present',

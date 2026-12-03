@@ -118,7 +118,7 @@ const About = () => {
          
         >
           <a 
-            href="./Adewale_CV_4.pdf" 
+            href="./Onidare_Adewale_CV.pdf" 
             download  
             className="flex items-center justify-center gap-2 px-6 py-3 font-semibold text-white bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg shadow-lg hover:from-purple-700 hover:to-blue-700 transition-all duration-300 ease-in-out transform hover:scale-105"
           >
