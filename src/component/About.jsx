@@ -136,7 +136,7 @@ const About = () => {
        
   <motion.div
     ref={aboutref2}
-    className="flex flex-col md:flex-row lg:flex-row gap-5 mt-8 lg:ml-25 lg:mt-8"
+    className="flex flex-row  md:flex-row lg:flex-row gap-5 mt-8 lg:ml-25 lg:mt-8"
     // Apply the container variants
     variants={containerVariants}
     initial="hidden"

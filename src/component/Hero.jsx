@@ -97,7 +97,7 @@ const Hero = () => {
           
             <motion.img initial={{opacity:0,x:50}}
             animate={{opacity:1, x:0}}
-            transition={{type:'spring',duration:0.5,stiffness:20,damping:15}} src='./my image.jpg' className=" rounded-2xl  m-auto pb-8 w-[350px] md:w-[550px] h-[400px] md:h-[420px] mr-16 " />
+            transition={{type:'spring',duration:0.5,stiffness:20,damping:15}} src='./my image.jpg' className=" rounded-2xl  m-auto pb-8 w-[350px] md:w-[550px] h-[400px] md:h-[420px]  " />
           
         </div>
       </div>
